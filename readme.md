@@ -29,4 +29,5 @@ Option 1:
 Option 2: 
   
   Incase if you wanna separate infrastructure code from SAM and Use terraform I am attaching the sample zip 
+  https://github.com/raobv1/Lambda-sam-terraform/blob/main/lambda_sam_terraform.zip
 
